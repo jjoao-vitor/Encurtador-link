@@ -1,24 +1,29 @@
-# README
+# Encurtador de Links
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Um projeto Rails para encurtar URLs longas de forma simples e rápida, com geração de códigos curtos, controle de usuários e histórico de links.
 
-Things you may want to cover:
+---
 
-* Ruby version
+## 💻 Tecnologias utilizadas
 
-* System dependencies
+- Ruby 3.4
+- Rails 8
+- PostgreSQL
+- Bootstrap 5
+- Turbo/Rails Hotwire
 
-* Configuration
+---
 
-* Database creation
+## 🚀 Funcionalidades
 
-* Database initialization
+- Encurtamento de URLs
+- Visualização de links criados
+- Redirecionamento para a URL original
+- Controle de usuários (cada link pertence a um usuário)
+- Dashboard simples e responsivo
 
-* How to run the test suite
+---
 
-* Services (job queues, cache servers, search engines, etc.)
+## 🎬 Demonstração
 
-* Deployment instructions
-
-* ...
+![Demonstração do Encurtador](public/ENCURTADOR-LINK.mp4.gif)
