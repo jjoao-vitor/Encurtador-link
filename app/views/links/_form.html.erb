@@ -1,0 +1,13 @@
+<%= form_with(model: link, local: true) do |form| %>
+  <div class="mb-3">
+    <%= form.label :original_url, "URL Original", class: "form-label" %>
+    <%= form.text_field :original_url, class: "form-control", placeholder: "https://exemplo.com" %>
+  </div>
+
+  <div class="mb-3">
+    <%= form.label :short_code, "Short Code (opcional)", class: "form-label" %>
+    <%= form.text_field :short_code, class: "form-control", placeholder: "abc123" %>
+  </div>
+
+  <%= form.submit class: "btn btn-success" %>
+<% end %>

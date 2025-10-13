@@ -1,0 +1,8 @@
+<h1>Link: <%= @link.short_code %></h1>
+
+<p><strong>URL Original:</strong> <%= link_to @link.original_url, @link.original_url, target: "_blank" %></p>
+<p><strong>Criado em:</strong> <%= @link.created_at.strftime("%d/%m/%Y %H:%M") %></p>
+
+<%= link_to "Editar", edit_link_path(@link), class: "btn btn-primary me-2" %>
+<%= link_to "Excluir", link_path(@link), data: { turbo_confirm: "Tem certeza?" }, class: "btn btn-danger", "data-turbo-method": "delete" %>
+<%= link_to "Voltar", links_path, class: "btn btn-secondary ms-2" %>

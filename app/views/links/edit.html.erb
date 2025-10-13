@@ -1,0 +1,18 @@
+<h1><%= @link.new_record? ? "Novo Link" : "Editar Link" %></h1>
+
+<%= form_with(model: @link, local: true) do |f| %>
+  <div class="mb-3">
+    <%= f.label :original_url %>
+    <%= f.text_field :original_url, class: "form-control" %>
+  </div>
+
+  <div class="mb-3">
+    <%= f.label :short_code %>
+    <%= f.text_field :short_code, class: "form-control" %>
+    <small class="form-text text-muted">Opcional: se vazio, será gerado automaticamente.</small>
+  </div>
+
+  <%= f.submit "Salvar", class: "btn btn-success" %>
+<% end %>
+
+<%= link_to "Voltar", links_path, class: "btn btn-secondary mt-2" %>

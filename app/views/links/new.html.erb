@@ -1,0 +1,12 @@
+<h1>Novo Link</h1>
+
+<%= form_with model: @link, local: true do |f| %>
+  <div class="mb-3">
+    <%= f.label :original_url, "URL Original" %>
+    <%= f.text_field :original_url, class: "form-control" %>
+  </div>
+
+  <%= f.submit "Criar Link", class: "btn btn-primary" %>
+<% end %>
+
+<%= link_to "Voltar", links_path, class: "btn btn-secondary mt-2" %>
